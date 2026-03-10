@@ -1,14 +1,5 @@
 # Organizador-Automatico_de_Downloads
-4. Organizador Automático de Downloads
 
-Um programa que organiza automaticamente a pasta Downloads:
+Organizador de Pastas com Tkinter
 
-Exemplo:
-
-PDFs → pasta documentos
-
-imagens → pasta imagens
-
-código → pasta projetos
-
-Parecido com funcionalidades do Dropbox.
+Um script em Python que organiza arquivos e pastas automaticamente, movendo arquivos para pastas específicas de acordo com suas extensões e pastas antigas para uma pasta “Outros”. Inclui interface gráfica com Tkinter e tratamento automático de nomes duplicados.
